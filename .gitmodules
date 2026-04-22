@@ -4,3 +4,12 @@
 [submodule "addons/diablohumastudio_framework/core"]
 	path = addons/diablohumastudio_framework/core
 	url = https://github.com/diablohumastudio/dhs-gd-fw-core
+[submodule "addons/diablohumastudio_framework/custom_components"]
+	path = addons/diablohumastudio_framework/custom_components
+	url = https://github.com/diablohumastudio/dhs-gd-fw-custom-components
+[submodule "addons/diablohumastudio_framework/scenes_and_resources_resaver"]
+	path = addons/diablohumastudio_framework/scenes_and_resources_resaver
+	url = https://github.com/diablohumastudio/dhs-gd-fw-scenes-resaver
+[submodule "addons/diablohumastudio_framework/custom_scenes_runner"]
+	path = addons/diablohumastudio_framework/custom_scenes_runner
+	url = https://github.com/diablohumastudio/dhs-gd-fw-custom-scenes-runner
