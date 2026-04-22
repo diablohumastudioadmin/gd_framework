@@ -1,3 +1,6 @@
 [submodule "addons/diablohumastudio_framework/visual_resources_editor"]
 	path = addons/diablohumastudio_framework/visual_resources_editor
 	url = https://github.com/diablohumastudio/dhs-gd-fw-visual-resources-editor
+[submodule "addons/diablohumastudio_framework/core"]
+	path = addons/diablohumastudio_framework/core
+	url = https://github.com/diablohumastudio/dhs-gd-fw-core
